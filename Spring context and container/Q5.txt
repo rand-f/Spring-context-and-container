@@ -1,0 +1,25 @@
+Q5:
+since the return from getMessage3() is used in getMessage2(), and the return from getMessage2() is used in MainCntroller(String data),  getMessage2 can not work before getMessage3 and MainController can not work before getMessage2(). the methods getMessage3() then getMesssage2() then MainController() must work in this order with getMessage1() having the frredom to work before or after or between them 
+for example the output can be-->
+hey from message1
+hey from message3
+hey from message2
+hey from main controller
+
+another possibility -->
+hey from message3
+hey from message1
+hey from message2
+hey from main controller
+
+another possibility -->
+hey from message3
+hey from message2
+hey from message1
+hey from main controller
+
+another possibility -->
+hey from message3
+hey from message2
+hey from main controller
+hey from message1

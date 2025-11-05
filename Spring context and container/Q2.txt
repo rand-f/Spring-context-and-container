@@ -1,0 +1,7 @@
+Q2:
+there is two methods: String getMessage1() and String getMessage2(String data), since annotation @Bean is used on both of them spring will call them both
+but since @Qualifier is used the spring context will be controlled to execute in order getMessage1() (which will print "hey from message1") and save the returned string "1" in the container, then use this return in getMessage2() (which will print "hey from message2" and save the return string "1" in the container, so the output will be -->
+hey from message1
+hey from message2
+
+String "1" from the getMessage1() and String "1" from getMessage2(String data) are saved in the container.

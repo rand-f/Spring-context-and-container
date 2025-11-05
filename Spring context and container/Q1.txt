@@ -1,0 +1,6 @@
+Q1:
+there is one method: String getMessage1(), since the annotation @Bean is used this method is included in the spring container so the spring will calls it and it's print-->
+hey from message1
+save the returned string "1" in the container.
+
+

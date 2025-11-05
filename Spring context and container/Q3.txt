@@ -1,0 +1,18 @@
+Q3:
+there are three methods, String getMessage1(), String getMessage2(String data), String getMessage3()
+
+since the return from getMessage3() is used in getMessage2(), getMessage2 can not work before getMessage3 but every other order can work, for example the output can be-->
+hey from message1
+hey from message3
+hey from message2
+
+another possibility -->
+hey from message3
+hey from message1
+hey from message2
+
+another possibility -->
+hey from message3
+hey from message2
+hey from message1
+
